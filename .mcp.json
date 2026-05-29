@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "pubmed": {
+      "type": "url",
+      "url": "https://pubmed.mcp.claude.com/mcp",
+      "description": "PubMed/MEDLINE — แหล่งอ้างอิงหลักสำหรับ Introduction, Methods justification และ Discussion (เน้น Q1/Q2 indexed journals)"
+    },
+    "consensus": {
+      "type": "url",
+      "url": "https://mcp.consensus.app/mcp",
+      "description": "Consensus.app — ตรวจสอบ scientific consensus ของทุก claim ใน manuscript (Consensus Meter agree/disagree/inconclusive)"
+    },
+    "scholar-gateway": {
+      "type": "url",
+      "url": "https://connector.scholargateway.ai/mcp",
+      "description": "Google Scholar / Semantic Scholar — หา landmark papers, highly-cited references, และงานคลาสสิกที่ขาดหายจาก PubMed"
+    }
+  }
+}
